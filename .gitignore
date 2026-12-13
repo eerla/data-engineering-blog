@@ -1,1 +1,6 @@
 .venv
+.imported_urls.json
+debug_profile.html
+debug_profile.py
+~/.medium-importer-profile/
+.medium-importer-profile/
