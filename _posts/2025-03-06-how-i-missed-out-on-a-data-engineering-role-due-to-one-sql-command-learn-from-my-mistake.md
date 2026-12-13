@@ -4,6 +4,7 @@ title: "How I Missed Out on a Data Engineering Role Due to One SQL Command —
 date: 2025-03-06
 categories: data-engineering
 tags: []
+series: \"SQL & Databases"
 canonical_url: "https://medium.com/@think-data/how-i-missed-out-on-a-data-engineering-role-due-to-one-sql-command-learn-from-my-mistake-cf79ec828977"
 original_url: "https://medium.com/@think-data/how-i-missed-out-on-a-data-engineering-role-due-to-one-sql-command-learn-from-my-mistake-cf79ec828977"
 ---

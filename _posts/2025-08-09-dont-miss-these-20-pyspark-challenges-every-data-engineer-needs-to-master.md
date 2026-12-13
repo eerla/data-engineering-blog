@@ -4,6 +4,7 @@ title: "Don’t Miss These 20 PySpark Challenges Every Data Engineer Needs to Ma
 date: 2025-08-09
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/dont-miss-these-20-pyspark-challenges-every-data-engineer-needs-to-master-59af4b41fcd5"
 original_url: "https://medium.com/@think-data/dont-miss-these-20-pyspark-challenges-every-data-engineer-needs-to-master-59af4b41fcd5"
 ---

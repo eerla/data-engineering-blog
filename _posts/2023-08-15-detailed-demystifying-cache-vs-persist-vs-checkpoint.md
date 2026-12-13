@@ -4,6 +4,7 @@ title: "Detailed Demystifying - Cache vs Persist vs Checkpoint"
 date: 2023-08-15
 categories: data-engineering
 tags: []
+series: \"AI Engineering"
 canonical_url: "https://medium.com/@think-data/detailed-demystifying-cache-vs-persist-vs-checkpoint-529503e23605"
 original_url: "https://medium.com/@think-data/detailed-demystifying-cache-vs-persist-vs-checkpoint-529503e23605"
 ---

@@ -4,6 +4,7 @@ title: "Data Engineer to Lead Data Engineer:"
 date: 2024-07-21
 categories: data-engineering
 tags: []
+series: \"Career Growth"
 canonical_url: "https://medium.com/@think-data/data-engineer-to-lead-data-engineer-e0abb060b632"
 original_url: "https://medium.com/@think-data/data-engineer-to-lead-data-engineer-e0abb060b632"
 ---

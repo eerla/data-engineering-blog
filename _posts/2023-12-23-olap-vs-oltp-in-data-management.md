@@ -4,6 +4,7 @@ title: "OLAP vs. OLTP in Data Management"
 date: 2023-12-23
 categories: data-engineering
 tags: []
+series: \"SQL & Databases"
 canonical_url: "https://medium.com/@think-data/olap-vs-oltp-in-data-management-bd75ea66fe67"
 original_url: "https://medium.com/@think-data/olap-vs-oltp-in-data-management-bd75ea66fe67"
 ---

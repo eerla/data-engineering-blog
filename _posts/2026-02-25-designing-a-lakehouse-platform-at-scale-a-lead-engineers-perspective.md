@@ -4,6 +4,7 @@ title: "Designing a Lakehouse Platform at Scale: A Lead Engineer’s Perspective
 date: 2026-02-25
 categories: data-engineering
 tags: []
+series: \"Career Growth"
 canonical_url: "https://medium.com/@think-data/designing-a-lakehouse-platform-at-scale-a-lead-engineers-perspective-facb0d049e29"
 original_url: "https://medium.com/@think-data/designing-a-lakehouse-platform-at-scale-a-lead-engineers-perspective-facb0d049e29"
 ---

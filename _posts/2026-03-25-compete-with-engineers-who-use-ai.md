@@ -4,6 +4,7 @@ title: "You're Not Competing with AI - You're Competing with Engineers Who Use I
 date: 2026-03-25
 categories: ai-engineering
 tags: [ai, cursor, engineering, productivity, tools]
+series: \"AI Engineering"
 ---
 
 I'm not saying this after a weekend of trying AI tools. I'm saying this after 2 years of using Cursor consistently - while working a demanding full-time job. And I'll be direct: The way most engineers are still writing code today is already outdated.

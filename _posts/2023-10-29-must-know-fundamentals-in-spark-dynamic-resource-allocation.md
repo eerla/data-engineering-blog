@@ -4,6 +4,7 @@ title: "Must Know Fundamentals In Spark: Dynamic Resource Allocation"
 date: 2023-10-29
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/must-know-fundamentals-in-spark-dynamic-resource-allocation-9ffa0a1b889d"
 original_url: "https://medium.com/@think-data/must-know-fundamentals-in-spark-dynamic-resource-allocation-9ffa0a1b889d"
 ---

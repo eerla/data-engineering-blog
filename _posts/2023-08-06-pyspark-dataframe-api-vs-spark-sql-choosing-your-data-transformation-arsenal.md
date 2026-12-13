@@ -4,6 +4,7 @@ title: "PySpark DataFrame API vs. Spark SQL — Choosing Your Data Transform
 date: 2023-08-06
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/pyspark-dataframe-api-vs-spark-sql-choosing-your-data-transformation-arsenal-51ee76cf9855"
 original_url: "https://medium.com/@think-data/pyspark-dataframe-api-vs-spark-sql-choosing-your-data-transformation-arsenal-51ee76cf9855"
 ---

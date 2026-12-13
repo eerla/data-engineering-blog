@@ -4,6 +4,7 @@ title: "Deploying Your First Real Application to Kubernetes"
 date: 2026-05-23
 categories: data-engineering
 tags: []
+series: \"Platform Engineering"
 canonical_url: "https://medium.com/@think-data/deploying-your-first-real-application-to-kubernetes-c63f0884710b"
 original_url: "https://medium.com/@think-data/deploying-your-first-real-application-to-kubernetes-c63f0884710b"
 ---

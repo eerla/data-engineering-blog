@@ -4,6 +4,7 @@ title: "Data Engineering Interview Questions:"
 date: 2023-10-03
 categories: data-engineering
 tags: []
+series: \"Career Growth"
 canonical_url: "https://medium.com/@think-data/data-engineering-interview-questions-7f72650ae380"
 original_url: "https://medium.com/@think-data/data-engineering-interview-questions-7f72650ae380"
 ---

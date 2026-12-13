@@ -4,6 +4,7 @@ title: "Starting with Spark? This is your gateway!"
 date: 2023-12-12
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/starting-with-spark-this-is-your-gateway-fc0dab811f44"
 original_url: "https://medium.com/@think-data/starting-with-spark-this-is-your-gateway-fc0dab811f44"
 ---

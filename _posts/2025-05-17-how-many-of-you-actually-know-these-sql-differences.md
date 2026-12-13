@@ -4,6 +4,7 @@ title: "How Many of You Actually Know These SQL Differences?"
 date: 2025-05-17
 categories: data-engineering
 tags: []
+series: \"SQL & Databases"
 canonical_url: "https://medium.com/@think-data/how-many-of-you-actually-know-these-sql-differences-758eb5412110"
 original_url: "https://medium.com/@think-data/how-many-of-you-actually-know-these-sql-differences-758eb5412110"
 ---

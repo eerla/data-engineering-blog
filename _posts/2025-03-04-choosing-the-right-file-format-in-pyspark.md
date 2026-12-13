@@ -4,6 +4,7 @@ title: "Choosing the Right File Format in PySpark 🚀"
 date: 2025-03-04
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/choosing-the-right-file-format-in-pyspark-9a4bdb6252f7"
 original_url: "https://medium.com/@think-data/choosing-the-right-file-format-in-pyspark-9a4bdb6252f7"
 ---

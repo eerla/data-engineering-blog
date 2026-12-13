@@ -4,6 +4,7 @@ title: "Uncover PySpark Performance Optimization"
 date: 2023-08-06
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/unveiling-pyspark-performance-optimization-e9f524b4d9a9"
 original_url: "https://medium.com/@think-data/unveiling-pyspark-performance-optimization-e9f524b4d9a9"
 ---

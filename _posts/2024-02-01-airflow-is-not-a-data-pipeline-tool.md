@@ -4,6 +4,7 @@ title: "Airflow is Not a Data Pipeline Tool"
 date: 2024-02-01
 categories: data-engineering
 tags: [airflow, orchestration, workflow, data-pipeline]
+series: \"Airflow in Practice"
 ---
 
 If your Airflow tasks are doing real computation, your system is already mis-designed.

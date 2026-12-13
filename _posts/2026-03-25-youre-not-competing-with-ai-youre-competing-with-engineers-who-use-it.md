@@ -4,6 +4,7 @@ title: "You’re Not Competing with AI — You’re Competing with Engineers Who
 date: 2026-03-25
 categories: data-engineering
 tags: []
+series: \"AI Engineering"
 canonical_url: "https://medium.com/@think-data/youre-not-competing-with-ai-you-re-competing-with-engineers-who-use-it-c22eee20ebc3"
 original_url: "https://medium.com/@think-data/youre-not-competing-with-ai-you-re-competing-with-engineers-who-use-it-c22eee20ebc3"
 ---

@@ -4,6 +4,7 @@ title: "If You’re Not Letting AI Write Code, You’re Already Behind — But D
 date: 2026-04-22
 categories: data-engineering
 tags: []
+series: \"AI Engineering"
 canonical_url: "https://medium.com/@think-data/if-youre-not-letting-ai-write-code-you-re-already-behind-but-don-t-hand-it-the-keys-75c0d995824a"
 original_url: "https://medium.com/@think-data/if-youre-not-letting-ai-write-code-you-re-already-behind-but-don-t-hand-it-the-keys-75c0d995824a"
 ---

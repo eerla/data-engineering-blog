@@ -4,6 +4,7 @@ title: "Most RAG Systems Don’t Fail Because Retrieval Is Bad — They Fail Bec
 date: 2026-05-09
 categories: data-engineering
 tags: []
+series: \"AI Engineering"
 canonical_url: "https://medium.com/@think-data/most-rag-systems-dont-fail-because-retrieval-is-bad-they-fail-because-we-destroyed-the-context-ca4ed91b926c"
 original_url: "https://medium.com/@think-data/most-rag-systems-dont-fail-because-retrieval-is-bad-they-fail-because-we-destroyed-the-context-ca4ed91b926c"
 ---

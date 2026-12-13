@@ -4,6 +4,7 @@ title: "Why “Data Engineer” Is Quietly Becoming “Backend Engineer” — a
 date: 2026-03-22
 categories: data-engineering
 tags: []
+series: \"Data Pipelines"
 canonical_url: "https://medium.com/@think-data/why-data-engineer-is-quietly-becoming-backend-engineer-and-why-thats-correct-6e9e57c2c220"
 original_url: "https://medium.com/@think-data/why-data-engineer-is-quietly-becoming-backend-engineer-and-why-thats-correct-6e9e57c2c220"
 ---

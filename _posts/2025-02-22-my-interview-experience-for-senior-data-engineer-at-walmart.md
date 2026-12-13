@@ -4,6 +4,7 @@ title: "My Interview Experience for Senior Data Engineer at Walmart"
 date: 2025-02-22
 categories: data-engineering
 tags: []
+series: \"Career Growth"
 canonical_url: "https://medium.com/@think-data/my-interview-experience-for-senior-data-engineer-at-walmart-147ea4a6aadc"
 original_url: "https://medium.com/@think-data/my-interview-experience-for-senior-data-engineer-at-walmart-147ea4a6aadc"
 ---

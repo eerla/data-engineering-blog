@@ -4,6 +4,7 @@ title: "You Don't Need Kafka for Everything"
 date: 2024-02-05
 categories: data-engineering
 tags: [kafka, messaging, architecture, system-design]
+series: \"Streaming vs Batch"
 ---
 
 <!-- PASTE YOUR MEDIUM CONTENT HERE -->

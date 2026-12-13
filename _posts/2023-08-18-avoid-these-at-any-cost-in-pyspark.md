@@ -4,6 +4,7 @@ title: "Avoid these at any cost in PySpark:"
 date: 2023-08-18
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/avoid-these-at-any-cost-in-pyspark-13c55c98c95c"
 original_url: "https://medium.com/@think-data/avoid-these-at-any-cost-in-pyspark-13c55c98c95c"
 ---

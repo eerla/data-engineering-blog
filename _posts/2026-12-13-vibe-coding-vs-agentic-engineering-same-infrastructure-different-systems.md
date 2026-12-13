@@ -4,6 +4,7 @@ title: "Vibe Coding vs Agentic Engineering: Same Infrastructure, Different Syste
 date: 2026-12-13
 categories: data-engineering
 tags: []
+series: \"AI Engineering"
 canonical_url: ""
 original_url: ""
 ---

@@ -4,6 +4,7 @@ title: "This ML Pipeline Was Burning an Engineer’s Yearly Salary… Every Mont
 date: 2026-03-14
 categories: data-engineering
 tags: []
+series: \"Career Growth"
 canonical_url: "https://medium.com/@think-data/this-ml-pipeline-was-burning-an-engineers-yearly-salary-every-month-18d0549514bf"
 original_url: "https://medium.com/@think-data/this-ml-pipeline-was-burning-an-engineers-yearly-salary-every-month-18d0549514bf"
 ---

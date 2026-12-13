@@ -4,6 +4,7 @@ title: "If you run a Delta Lake long enough, you will hit these!"
 date: 2026-02-27
 categories: data-engineering
 tags: []
+series: \"Delta Lake Internals"
 canonical_url: "https://medium.com/@think-data/if-you-run-a-delta-lake-long-enough-you-will-hit-these-c736857a4c0d"
 original_url: "https://medium.com/@think-data/if-you-run-a-delta-lake-long-enough-you-will-hit-these-c736857a4c0d"
 ---

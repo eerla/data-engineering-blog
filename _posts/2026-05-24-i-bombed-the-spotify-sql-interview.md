@@ -4,6 +4,7 @@ title: "I Bombed the Spotify SQL Interview"
 date: 2026-05-24
 categories: data-engineering
 tags: []
+series: \"Career Growth"
 canonical_url: "https://medium.com/@think-data/i-bombed-the-spotify-sql-interview-78fb09ffebea"
 original_url: "https://medium.com/@think-data/i-bombed-the-spotify-sql-interview-78fb09ffebea"
 ---

@@ -4,6 +4,7 @@ title: "Nobody Tells You This About Becoming a Lead Data Engineer"
 date: 2026-03-09
 categories: data-engineering
 tags: []
+series: \"Career Growth"
 canonical_url: "https://medium.com/@think-data/nobody-tells-you-this-about-becoming-a-lead-data-engineer-bbe69169340a"
 original_url: "https://medium.com/@think-data/nobody-tells-you-this-about-becoming-a-lead-data-engineer-bbe69169340a"
 ---

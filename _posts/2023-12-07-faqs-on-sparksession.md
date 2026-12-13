@@ -4,6 +4,7 @@ title: "FAQ’S on SparkSession:"
 date: 2023-12-07
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/faqs-on-sparksession-294b8f416ba8"
 original_url: "https://medium.com/@think-data/faqs-on-sparksession-294b8f416ba8"
 ---

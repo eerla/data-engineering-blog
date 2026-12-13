@@ -4,6 +4,7 @@ title: "This level of detail in Spark is tackled only by experts — 2"
 date: 2023-11-14
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/this-level-of-detail-in-spark-is-tackled-only-by-experts-2-975cfb41af50"
 original_url: "https://medium.com/@think-data/this-level-of-detail-in-spark-is-tackled-only-by-experts-2-975cfb41af50"
 ---

@@ -4,6 +4,7 @@ title: "Kubernetes From First Principles"
 date: 2026-05-22
 categories: data-engineering
 tags: []
+series: \"Platform Engineering"
 canonical_url: "https://medium.com/@think-data/kubernetes-from-first-principles-61152389d520"
 original_url: "https://medium.com/@think-data/kubernetes-from-first-principles-61152389d520"
 ---

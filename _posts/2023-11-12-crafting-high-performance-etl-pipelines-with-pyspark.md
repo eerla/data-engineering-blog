@@ -4,6 +4,7 @@ title: "Crafting High-Performance ETL Pipelines with PySpark"
 date: 2023-11-12
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/crafting-high-performance-etl-pipelines-with-pyspark-05d5cfac8c6a"
 original_url: "https://medium.com/@think-data/crafting-high-performance-etl-pipelines-with-pyspark-05d5cfac8c6a"
 ---

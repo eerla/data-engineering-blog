@@ -4,6 +4,7 @@ title: "Master PySpark Transformations: Solve Real-World Data Challenges with Ea
 date: 2025-03-07
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/master-pyspark-transformations-solve-real-world-data-challenges-with-ease-ad0b8deb7fa6"
 original_url: "https://medium.com/@think-data/master-pyspark-transformations-solve-real-world-data-challenges-with-ease-ad0b8deb7fa6"
 ---

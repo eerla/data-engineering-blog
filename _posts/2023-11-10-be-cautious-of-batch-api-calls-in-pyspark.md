@@ -4,6 +4,7 @@ title: "Be Cautious of Batch API calls in PySpark"
 date: 2023-11-10
 categories: data-engineering
 tags: []
+series: \"PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/be-cautious-of-batch-api-calls-in-pyspark-6e30295b8118"
 original_url: "https://medium.com/@think-data/be-cautious-of-batch-api-calls-in-pyspark-6e30295b8118"
 ---

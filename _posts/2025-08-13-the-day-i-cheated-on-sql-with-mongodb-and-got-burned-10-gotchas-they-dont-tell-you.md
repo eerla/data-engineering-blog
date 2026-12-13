@@ -4,6 +4,7 @@ title: "The Day I Cheated on SQL with MongoDB… and Got Burned (10 Gotchas They
 date: 2025-08-13
 categories: data-engineering
 tags: []
+series: \"SQL & Databases"
 canonical_url: "https://medium.com/@think-data/the-day-i-cheated-on-sql-with-mongodb-and-got-burned-10-gotchas-they-dont-tell-you-12330acb1788"
 original_url: "https://medium.com/@think-data/the-day-i-cheated-on-sql-with-mongodb-and-got-burned-10-gotchas-they-dont-tell-you-12330acb1788"
 ---

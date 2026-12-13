@@ -4,6 +4,7 @@ title: "Docker From First Principles"
 date: 2026-05-20
 categories: data-engineering
 tags: []
+series: \"Platform Engineering"
 canonical_url: "https://medium.com/@think-data/docker-from-first-principles-e48db43b360f"
 original_url: "https://medium.com/@think-data/docker-from-first-principles-e48db43b360f"
 ---
