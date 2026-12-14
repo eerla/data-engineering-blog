@@ -4,7 +4,7 @@ title: "Not all Data Pipelines Fail — They Succeed with the Wrong Data"
 date: 2026-04-10
 categories: data-engineering
 tags: []
-series: \"AI Engineering"
+series: "AI Engineering"
 canonical_url: "https://medium.com/@think-data/not-all-data-pipelines-fail-they-succeed-with-the-wrong-data-65214e96d5c7"
 original_url: "https://medium.com/@think-data/not-all-data-pipelines-fail-they-succeed-with-the-wrong-data-65214e96d5c7"
 ---

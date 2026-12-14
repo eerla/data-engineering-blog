@@ -4,7 +4,7 @@ title: "Junior Engineers Are Being Replaced — Senior Engineers Are Becoming Sp
 date: 2026-04-23
 categories: data-engineering
 tags: []
-series: \"Career Growth"
+series: "Career Growth"
 canonical_url: "https://medium.com/@think-data/junior-engineers-are-being-replaced-senior-engineers-are-becoming-spec-writers-cb46560e3855"
 original_url: "https://medium.com/@think-data/junior-engineers-are-being-replaced-senior-engineers-are-becoming-spec-writers-cb46560e3855"
 ---

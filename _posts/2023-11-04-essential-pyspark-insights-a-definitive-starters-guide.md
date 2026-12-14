@@ -4,7 +4,7 @@ title: "Essential PySpark Insights: A Definitive Starter’s Guide"
 date: 2023-11-04
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/essential-pyspark-insights-a-definitive-starters-guide-ca538bbf06b4"
 original_url: "https://medium.com/@think-data/essential-pyspark-insights-a-definitive-starters-guide-ca538bbf06b4"
 ---

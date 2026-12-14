@@ -4,7 +4,7 @@ title: "Your Data Is “High Quality.” So Why Is Your LLM Still Hallucinating?
 date: 2026-05-11
 categories: data-engineering
 tags: []
-series: \"AI Engineering"
+series: "AI Engineering"
 canonical_url: "https://medium.com/@think-data/your-data-is-high-quality-so-why-is-your-llm-still-hallucinating-947d107e2bf2"
 original_url: "https://medium.com/@think-data/your-data-is-high-quality-so-why-is-your-llm-still-hallucinating-947d107e2bf2"
 ---

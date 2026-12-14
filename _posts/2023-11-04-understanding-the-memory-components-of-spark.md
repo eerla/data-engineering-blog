@@ -4,7 +4,7 @@ title: "Understanding the Memory Components of Spark:"
 date: 2023-11-04
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/understanding-the-memory-components-of-spark-e3070f315d17"
 original_url: "https://medium.com/@think-data/understanding-the-memory-components-of-spark-e3070f315d17"
 ---

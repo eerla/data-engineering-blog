@@ -4,7 +4,7 @@ title: "How Bad Data Modeling Quietly Breaks Analytics (And Why Most Data Engine
 date: 2026-02-02
 categories: data-engineering
 tags: []
-series: \"Data Pipelines"
+series: "Data Pipelines"
 canonical_url: "https://medium.com/@think-data/how-bad-data-modeling-quietly-breaks-analytics-and-why-most-data-engineers-dont-notice-72640d9354f3"
 original_url: "https://medium.com/@think-data/how-bad-data-modeling-quietly-breaks-analytics-and-why-most-data-engineers-dont-notice-72640d9354f3"
 ---

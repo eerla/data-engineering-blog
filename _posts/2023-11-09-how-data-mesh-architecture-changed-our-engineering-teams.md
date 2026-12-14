@@ -4,7 +4,7 @@ title: "How Data Mesh Architecture changed our Engineering Teams"
 date: 2023-11-09
 categories: data-engineering
 tags: []
-series: \"Data Architecture"
+series: "Data Architecture"
 canonical_url: "https://medium.com/@think-data/data-mesh-architecture-in-modern-data-engineering-762ac7f8901b"
 original_url: "https://medium.com/@think-data/data-mesh-architecture-in-modern-data-engineering-762ac7f8901b"
 ---

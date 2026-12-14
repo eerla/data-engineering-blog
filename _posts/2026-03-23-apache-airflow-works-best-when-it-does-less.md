@@ -4,7 +4,7 @@ title: "Apache Airflow Works Best When It Does Less"
 date: 2026-03-23
 categories: data-engineering
 tags: []
-series: \"Airflow in Practice"
+series: "Airflow in Practice"
 canonical_url: "https://medium.com/@think-data/airflow-is-not-your-compute-engine-treat-it-like-one-and-it-will-break-6bffe59022d5"
 original_url: "https://medium.com/@think-data/airflow-is-not-your-compute-engine-treat-it-like-one-and-it-will-break-6bffe59022d5"
 ---

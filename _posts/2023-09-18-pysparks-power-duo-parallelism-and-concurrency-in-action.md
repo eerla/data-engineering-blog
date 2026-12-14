@@ -4,7 +4,7 @@ title: "PySpark’s Power Duo: Parallelism and Concurrency in Action"
 date: 2023-09-18
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/pysparks-power-duo-parallelism-and-concurrency-in-action-6eee15d40dc7"
 original_url: "https://medium.com/@think-data/pysparks-power-duo-parallelism-and-concurrency-in-action-6eee15d40dc7"
 ---

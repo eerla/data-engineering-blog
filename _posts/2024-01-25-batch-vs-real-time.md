@@ -4,7 +4,7 @@ title: "Batch > Real-Time (Most of the Time)"
 date: 2024-01-25
 categories: data-engineering
 tags: [batch-processing, real-time, streaming, architecture]
-series: \"Streaming vs Batch"
+series: "Streaming vs Batch"
 ---
 
 <!-- PASTE YOUR MEDIUM CONTENT HERE -->

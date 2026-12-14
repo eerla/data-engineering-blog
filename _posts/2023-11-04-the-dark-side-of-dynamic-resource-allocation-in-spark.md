@@ -4,7 +4,7 @@ title: "The Dark Side of Dynamic Resource Allocation in Spark"
 date: 2023-11-04
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/the-dark-side-of-dynamic-resource-allocation-in-spark-f075d213f44b"
 original_url: "https://medium.com/@think-data/the-dark-side-of-dynamic-resource-allocation-in-spark-f075d213f44b"
 ---

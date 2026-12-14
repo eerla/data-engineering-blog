@@ -4,7 +4,7 @@ title: "Spark on GCP is Overkill - Use BigQuery Instead"
 date: 2024-01-15
 categories: data-engineering
 tags: [spark, performance, optimization, system-design, BigQuery, GCP]
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 ---
 
 

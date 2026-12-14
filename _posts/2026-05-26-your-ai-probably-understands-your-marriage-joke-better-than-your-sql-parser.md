@@ -4,7 +4,7 @@ title: "Your AI Probably Understands Your Marriage Joke Better Than Your SQL Par
 date: 2026-05-26
 categories: data-engineering
 tags: []
-series: \"AI Engineering"
+series: "AI Engineering"
 canonical_url: "https://medium.com/@think-data/your-ai-probably-understands-your-marriage-joke-better-than-your-sql-parser-ef9fb2aed71f"
 original_url: "https://medium.com/@think-data/your-ai-probably-understands-your-marriage-joke-better-than-your-sql-parser-ef9fb2aed71f"
 ---

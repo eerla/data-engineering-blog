@@ -4,7 +4,7 @@ title: "dbt Changed Data Engineering Forever"
 date: 2024-02-10
 categories: data-engineering
 tags: [dbt, transformation, sql, data-warehouse]
-series: \"Data Architecture"
+series: "Data Architecture"
 ---
 
 <!-- PASTE YOUR MEDIUM CONTENT HERE -->

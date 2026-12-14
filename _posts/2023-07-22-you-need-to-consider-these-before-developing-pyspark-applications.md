@@ -4,7 +4,7 @@ title: "You need to consider these before developing PySpark Applications."
 date: 2023-07-22
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/you-need-to-consider-these-before-developing-pyspark-applications-30793929c90e"
 original_url: "https://medium.com/@think-data/you-need-to-consider-these-before-developing-pyspark-applications-30793929c90e"
 ---

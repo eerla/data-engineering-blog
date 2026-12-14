@@ -4,7 +4,7 @@ title: "I Dug into Delta Lake’s Transaction Log — This Is How ACID Actually 
 date: 2026-03-19
 categories: data-engineering
 tags: []
-series: \"Delta Lake Internals"
+series: "Delta Lake Internals"
 canonical_url: "https://medium.com/@think-data/i-dug-into-delta-lakes-transaction-log-this-is-how-acid-actually-works-on-s3-372fdb13ab3d"
 original_url: "https://medium.com/@think-data/i-dug-into-delta-lakes-transaction-log-this-is-how-acid-actually-works-on-s3-372fdb13ab3d"
 ---

@@ -4,7 +4,7 @@ title: "Navigating Spark’s Hierarchy: App, Job, Stage, Task"
 date: 2023-09-21
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/navigating-sparks-hierarchy-app-job-stage-task-16fcff8c4218"
 original_url: "https://medium.com/@think-data/navigating-sparks-hierarchy-app-job-stage-task-16fcff8c4218"
 ---

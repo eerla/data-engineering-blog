@@ -4,7 +4,7 @@ title: "Data quality checks are useless if your data isn’t interpretable by an
 date: 2026-05-16
 categories: data-engineering
 tags: []
-series: \"AI Engineering"
+series: "AI Engineering"
 canonical_url: "https://medium.com/@think-data/data-quality-checks-are-useless-if-your-data-isnt-interpretable-by-an-llm-817c4e50f413"
 original_url: "https://medium.com/@think-data/data-quality-checks-are-useless-if-your-data-isnt-interpretable-by-an-llm-817c4e50f413"
 ---

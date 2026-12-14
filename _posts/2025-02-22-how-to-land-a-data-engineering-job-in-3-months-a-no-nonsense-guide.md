@@ -4,7 +4,7 @@ title: "How to Land a Data Engineering Job in 3 Months: A No-Nonsense Guide"
 date: 2025-02-22
 categories: data-engineering
 tags: []
-series: \"Career Growth"
+series: "Career Growth"
 canonical_url: "https://medium.com/@think-data/how-to-land-a-data-engineering-job-in-3-months-a-no-nonsense-guide-71e1f49890d6"
 original_url: "https://medium.com/@think-data/how-to-land-a-data-engineering-job-in-3-months-a-no-nonsense-guide-71e1f49890d6"
 ---

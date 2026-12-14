@@ -4,7 +4,7 @@ title: "SQL Isn’t Old — It’s the Only Thing That Never Broke"
 date: 2026-04-09
 categories: data-engineering
 tags: []
-series: \"SQL & Databases"
+series: "SQL & Databases"
 canonical_url: "https://medium.com/@think-data/sql-isnt-old-it-s-the-only-thing-that-never-broke-588d2a8abb13"
 original_url: "https://medium.com/@think-data/sql-isnt-old-it-s-the-only-thing-that-never-broke-588d2a8abb13"
 ---

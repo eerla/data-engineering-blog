@@ -4,7 +4,7 @@ title: "Mastering Lazy Evaluation: A Must-Know for PySpark Pros!"
 date: 2023-07-30
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/mastering-lazy-evaluation-a-must-know-for-pyspark-pros-ac855202495e"
 original_url: "https://medium.com/@think-data/mastering-lazy-evaluation-a-must-know-for-pyspark-pros-ac855202495e"
 ---

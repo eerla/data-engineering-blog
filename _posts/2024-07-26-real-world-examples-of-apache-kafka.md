@@ -4,7 +4,7 @@ title: "Real-World Examples of Apache Kafka"
 date: 2024-07-26
 categories: data-engineering
 tags: []
-series: \"Streaming vs Batch"
+series: "Streaming vs Batch"
 canonical_url: "https://medium.com/@think-data/real-world-examples-of-apache-kafka-1f9f44d57ad4"
 original_url: "https://medium.com/@think-data/real-world-examples-of-apache-kafka-1f9f44d57ad4"
 ---

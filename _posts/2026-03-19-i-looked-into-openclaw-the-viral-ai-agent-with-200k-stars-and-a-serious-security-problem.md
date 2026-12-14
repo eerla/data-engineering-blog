@@ -4,7 +4,7 @@ title: "I Looked into OpenClaw — The Viral AI Agent With 200K+ Stars… and a 
 date: 2026-03-19
 categories: data-engineering
 tags: []
-series: \"AI Engineering"
+series: "AI Engineering"
 canonical_url: "https://medium.com/@think-data/i-looked-into-openclaw-the-viral-ai-agent-with-200k-stars-and-a-serious-security-problem-c7489a5c4e1d"
 original_url: "https://medium.com/@think-data/i-looked-into-openclaw-the-viral-ai-agent-with-200k-stars-and-a-serious-security-problem-c7489a5c4e1d"
 ---

@@ -4,7 +4,7 @@ title: "Avoid these Newbie Mistakes by Unlocking the Art of Naming Python Object
 date: 2023-07-22
 categories: data-engineering
 tags: []
-series: \"Data Engineering Myths"
+series: "Data Engineering Myths"
 canonical_url: "https://medium.com/@think-data/avoid-these-newbie-mistakes-by-unlocking-the-art-of-naming-python-objects-a-journey-to-better-code-5f666f20ea6a"
 original_url: "https://medium.com/@think-data/avoid-these-newbie-mistakes-by-unlocking-the-art-of-naming-python-objects-a-journey-to-better-code-5f666f20ea6a"
 ---

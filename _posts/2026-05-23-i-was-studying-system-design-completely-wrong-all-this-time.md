@@ -4,7 +4,7 @@ title: "I Was Studying System Design Completely Wrong All This Time"
 date: 2026-05-23
 categories: data-engineering
 tags: []
-series: \"System Design"
+series: "System Design"
 canonical_url: "https://medium.com/@think-data/i-was-studying-system-design-completely-wrong-all-this-time-c71856a48cd8"
 original_url: "https://medium.com/@think-data/i-was-studying-system-design-completely-wrong-all-this-time-c71856a48cd8"
 ---

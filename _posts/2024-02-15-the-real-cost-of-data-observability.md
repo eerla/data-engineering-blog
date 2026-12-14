@@ -4,7 +4,7 @@ title: "The Real Cost of Data Observability"
 date: 2024-02-15
 categories: data-engineering
 tags: [observability, data-quality, monitoring, cost]
-series: \"Data Pipelines"
+series: "Data Pipelines"
 ---
 
 <!-- PASTE YOUR MEDIUM CONTENT HERE -->

@@ -4,7 +4,7 @@ title: "10 Hard‑Earned Lessons for Designing Reliable Data Pipelines"
 date: 2026-05-30
 categories: data-engineering
 tags: []
-series: \"Data Pipelines"
+series: "Data Pipelines"
 canonical_url: "https://medium.com/@think-data/10-hard-earned-lessons-for-designing-reliable-data-pipelines-f6f082a8038a"
 original_url: "https://medium.com/@think-data/10-hard-earned-lessons-for-designing-reliable-data-pipelines-f6f082a8038a"
 ---

@@ -4,7 +4,7 @@ title: "Stop Copying FAANG Architectures — You’re Not FAANG"
 date: 2026-04-07
 categories: data-engineering
 tags: []
-series: \"System Design"
+series: "System Design"
 canonical_url: "https://medium.com/@think-data/stop-copying-the-uber-stack-youre-not-running-at-uber-scale-baa3f95b1484"
 original_url: "https://medium.com/@think-data/stop-copying-the-uber-stack-youre-not-running-at-uber-scale-baa3f95b1484"
 ---

@@ -4,7 +4,7 @@ title: "Trickest SQL question I have Encountered"
 date: 2023-11-14
 categories: data-engineering
 tags: []
-series: \"SQL & Databases"
+series: "SQL & Databases"
 canonical_url: "https://medium.com/@think-data/trickest-sql-question-i-have-encountered-68e000a14692"
 original_url: "https://medium.com/@think-data/trickest-sql-question-i-have-encountered-68e000a14692"
 ---

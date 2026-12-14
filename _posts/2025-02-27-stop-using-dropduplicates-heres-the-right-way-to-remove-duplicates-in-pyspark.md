@@ -4,7 +4,7 @@ title: "Stop Using dropDuplicates()! Here’s the Right Way to Remove Duplicates
 date: 2025-02-27
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/stop-using-dropduplicates-heres-the-right-way-to-remove-duplicates-in-pyspark-4e43d183fa28"
 original_url: "https://medium.com/@think-data/stop-using-dropduplicates-heres-the-right-way-to-remove-duplicates-in-pyspark-4e43d183fa28"
 ---

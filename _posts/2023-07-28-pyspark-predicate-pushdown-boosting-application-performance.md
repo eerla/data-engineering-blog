@@ -4,7 +4,7 @@ title: "Pyspark Predicate Pushdown: Boosting Application Performance"
 date: 2023-07-28
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/pyspark-predicate-pushdown-boosting-application-performance-75ad469244f4"
 original_url: "https://medium.com/@think-data/pyspark-predicate-pushdown-boosting-application-performance-75ad469244f4"
 ---

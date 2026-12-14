@@ -4,7 +4,7 @@ title: "Why Kubernetes Became Inevitable"
 date: 2026-05-21
 categories: data-engineering
 tags: []
-series: \"Platform Engineering"
+series: "Platform Engineering"
 canonical_url: "https://medium.com/@think-data/why-kubernetes-became-inevitable-2cc2d21a3a5b"
 original_url: "https://medium.com/@think-data/why-kubernetes-became-inevitable-2cc2d21a3a5b"
 ---

@@ -4,7 +4,7 @@ title: "Pandas vs. PySpark: Which One Should You Use and When?"
 date: 2025-02-25
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/pandas-vs-pyspark-which-one-should-you-use-and-when-d2e3f9405012"
 original_url: "https://medium.com/@think-data/pandas-vs-pyspark-which-one-should-you-use-and-when-d2e3f9405012"
 ---

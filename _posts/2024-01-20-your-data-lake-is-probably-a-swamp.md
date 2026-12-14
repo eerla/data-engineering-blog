@@ -4,7 +4,7 @@ title: "Your Data Lake is Probably a Swamp"
 date: 2024-01-20
 categories: data-engineering
 tags: [data-lake, data-governance, architecture, quality]
-series: \"Data Architecture"
+series: "Data Architecture"
 ---
 
 <!-- PASTE YOUR MEDIUM CONTENT HERE -->

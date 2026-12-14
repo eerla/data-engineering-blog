@@ -4,7 +4,7 @@ title: "Part 1: You Built an API. Now Find Out How Much Traffic It Can Handle"
 date: 2026-12-13
 categories: data-engineering
 tags: [api, performance-testing, k6, load-testing, backend, system-design]
-series: \"System Design"
+series: "System Design"
 canonical_url: ""
 original_url: ""
 ---

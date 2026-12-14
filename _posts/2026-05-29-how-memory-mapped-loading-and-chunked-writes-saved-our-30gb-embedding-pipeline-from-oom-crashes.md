@@ -4,7 +4,7 @@ title: "How Memory-Mapped Loading and Chunked Writes Saved Our 30GB Embedding Pi
 date: 2026-05-29
 categories: data-engineering
 tags: []
-series: \"Data Pipelines"
+series: "Data Pipelines"
 canonical_url: "https://medium.com/@think-data/how-memory-mapped-loading-and-chunked-writes-saved-our-30gb-embedding-pipeline-from-oom-crashes-3cfcba365ebd"
 original_url: "https://medium.com/@think-data/how-memory-mapped-loading-and-chunked-writes-saved-our-30gb-embedding-pipeline-from-oom-crashes-3cfcba365ebd"
 ---

@@ -4,7 +4,7 @@ title: "Tune your Spark!"
 date: 2023-12-20
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/tune-your-spark-3167add3b432"
 original_url: "https://medium.com/@think-data/tune-your-spark-3167add3b432"
 ---

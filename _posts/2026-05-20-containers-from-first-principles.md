@@ -4,7 +4,7 @@ title: "Containers From First Principles"
 date: 2026-05-20
 categories: data-engineering
 tags: []
-series: \"AI Engineering"
+series: "AI Engineering"
 canonical_url: "https://medium.com/@think-data/containers-from-first-principles-2767ddbeb31c"
 original_url: "https://medium.com/@think-data/containers-from-first-principles-2767ddbeb31c"
 ---

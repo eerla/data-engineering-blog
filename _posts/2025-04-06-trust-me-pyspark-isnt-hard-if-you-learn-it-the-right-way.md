@@ -4,7 +4,7 @@ title: "Trust Me, PySpark Isn’t Hard — If You Learn It the Right Way"
 date: 2025-04-06
 categories: data-engineering
 tags: []
-series: \"PySpark Deep Dive"
+series: "PySpark Deep Dive"
 canonical_url: "https://medium.com/@think-data/trust-me-pyspark-isnt-hard-if-you-learn-it-the-right-way-8afa3a846650"
 original_url: "https://medium.com/@think-data/trust-me-pyspark-isnt-hard-if-you-learn-it-the-right-way-8afa3a846650"
 ---
